@@ -6,7 +6,7 @@ Full-screen React/TypeScript event photo booth for **ملتقى نحو الوا�
 
 Requires Node.js 20.19+ and internet access on first use to load the MediaPipe model and WASM files.
 
-```bash
+```bash                      
 npm install
 npm run dev
 ```
